@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | Student Activities</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkLogin()">
+  <header>Student Activities Platform</header>
+  <nav id="mainNav" class="hidden">
+    <a href="home.html">Home</a>
+    <a href="activities.html">Activities</a>
+    <a href="profile.html">Profile</a>
+    <a href="#" onclick="logout()">Logout</a>
+  </nav>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="activities.html">Activities</a>
+    <a href="profile.html">Profile</a>
+    <a href="#" onclick="logout()">Logout</a>
+  </nav>
+
+  <div class="container profile">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.xOngRTGvNQihRmDvtCr23gHaEf?pid=Api&P=0&h=180" alt="Profile Photo">
+    <h2 id="profileName"></h2>
+    <p id="profileEmail"></p>
+    <p>Member of: Basketball, Music, and Art Club.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
